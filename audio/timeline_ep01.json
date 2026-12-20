@@ -1,0 +1,1447 @@
+{
+  "longo": {
+    "duration": 555.999,
+    "scenes": [
+      {
+        "id": 1,
+        "slug": "cena1_gancho",
+        "hero": "18:30",
+        "seals": [
+          "FATO"
+        ],
+        "start": 0.0,
+        "end": 51.993,
+        "speech_end": 47.793,
+        "segments": [
+          {
+            "idx": 1,
+            "text": "Dezoito e trinta: ingerir cápsula.",
+            "start": 0.0,
+            "end": 2.53,
+            "dur": 2.53,
+            "pause_after": 1.567
+          },
+          {
+            "idx": 2,
+            "text": "Depois do efeito, proteger os metais.",
+            "start": 4.097,
+            "end": 7.064,
+            "dur": 2.967,
+            "pause_after": 1.517
+          },
+          {
+            "idx": 3,
+            "text": "Aguardar sinal.",
+            "start": 8.582,
+            "end": 9.762,
+            "dur": 1.181,
+            "pause_after": 1.517
+          },
+          {
+            "idx": 4,
+            "text": "Máscara.",
+            "start": 11.28,
+            "end": 11.974,
+            "dur": 0.695,
+            "pause_after": 1.967
+          },
+          {
+            "idx": 5,
+            "text": "Esse bilhete foi encontrado no bolso de um homem morto no alto de um morro em Niterói, em agosto de 1966.",
+            "start": 13.942,
+            "end": 21.802,
+            "dur": 7.86,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 6,
+            "text": "Ao lado dele, outro homem morto.",
+            "start": 23.519,
+            "end": 25.958,
+            "dur": 2.439,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 7,
+            "text": "Os dois vestiam terno, capa de chuva e uma máscara de chumbo sobre os olhos.",
+            "start": 27.676,
+            "end": 32.612,
+            "dur": 4.937,
+            "pause_after": 1.917
+          },
+          {
+            "idx": 8,
+            "text": "E até hoje, quase sessenta anos depois, ninguém sabe dizer do que eles morreram.",
+            "start": 34.53,
+            "end": 40.172,
+            "dur": 5.642,
+            "pause_after": 1.767
+          },
+          {
+            "idx": 9,
+            "text": "Esse é o caso das Máscaras de Chumbo.",
+            "start": 41.939,
+            "end": 44.231,
+            "dur": 2.291,
+            "pause_after": 1.617
+          },
+          {
+            "idx": 10,
+            "text": "E ele continua não encerrado.",
+            "start": 45.848,
+            "end": 47.793,
+            "dur": 1.945,
+            "pause_after": 4.2
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "slug": "cena2_quem_eram",
+        "hero": "DOIS TÉCNICOS",
+        "seals": [
+          "FATO"
+        ],
+        "start": 51.993,
+        "end": 111.784,
+        "speech_end": 107.584,
+        "segments": [
+          {
+            "idx": 1,
+            "text": "Miguel José Viana, 34 anos.",
+            "start": 51.993,
+            "end": 54.796,
+            "dur": 2.803,
+            "pause_after": 1.517
+          },
+          {
+            "idx": 2,
+            "text": "Manoel Pereira da Cruz, 32.",
+            "start": 56.314,
+            "end": 59.043,
+            "dur": 2.729,
+            "pause_after": 1.667
+          },
+          {
+            "idx": 3,
+            "text": "Os dois eram técnicos em eletrônica em Campos dos Goytacazes, no interior do Rio de Janeiro, onde trabalhavam com conserto de aparelhos.",
+            "start": 60.71,
+            "end": 69.489,
+            "dur": 8.779,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 4,
+            "text": "No dia 17 de agosto de 1966, eles saíram de casa dizendo às famílias que viajariam para comprar material de trabalho.",
+            "start": 71.206,
+            "end": 80.262,
+            "dur": 9.056,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 5,
+            "text": "Pegaram um ônibus e chegaram a Niterói no começo da tarde.",
+            "start": 81.98,
+            "end": 85.363,
+            "dur": 3.383,
+            "pause_after": 1.517
+          },
+          {
+            "idx": 6,
+            "text": "Chovia.",
+            "start": 86.88,
+            "end": 87.607,
+            "dur": 0.727,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 7,
+            "text": "Em Niterói, compraram duas capas de chuva iguais e uma garrafa de água mineral.",
+            "start": 89.325,
+            "end": 94.579,
+            "dur": 5.254,
+            "pause_after": 1.617
+          },
+          {
+            "idx": 8,
+            "text": "Depois, subiram o Morro do Vintém.",
+            "start": 96.196,
+            "end": 98.901,
+            "dur": 2.704,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 9,
+            "text": "Foi a última vez que alguém os viu com vida — pelo menos, a última vez que a investigação conseguiu confirmar.",
+            "start": 100.618,
+            "end": 107.584,
+            "dur": 6.965,
+            "pause_after": 4.2
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "slug": "cena3_descoberta",
+        "hero": "20 DE AGOSTO",
+        "seals": [
+          "FATO"
+        ],
+        "start": 111.784,
+        "end": 177.214,
+        "speech_end": 172.914,
+        "segments": [
+          {
+            "idx": 1,
+            "text": "Três dias depois, no sábado, 20 de agosto, um rapaz de 18 anos que empinava pipa no morro encontrou os dois corpos, lado a lado, já em decomposição.",
+            "start": 111.784,
+            "end": 122.806,
+            "dur": 11.022,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 2,
+            "text": "Não havia sinais aparentes de violência.",
+            "start": 124.523,
+            "end": 127.153,
+            "dur": 2.63,
+            "pause_after": 1.667
+          },
+          {
+            "idx": 3,
+            "text": "Perto deles, a polícia recolheu a garrafa de água vazia, um pacote com duas toalhas e as máscaras: peças rústicas de chumbo, recortadas em formato de óculos.",
+            "start": 128.82,
+            "end": 140.255,
+            "dur": 11.435,
+            "pause_after": 1.767
+          },
+          {
+            "idx": 4,
+            "text": "Num dos bolsos, um bloco de anotações com códigos de válvulas eletrônicas — material de trabalho dos dois — e o bilhete, com a letra que exames grafotécnicos atribuíram a Miguel.",
+            "start": 142.022,
+            "end": 153.93,
+            "dur": 11.907,
+            "pause_after": 1.817
+          },
+          {
+            "idx": 5,
+            "text": "Repare no que esse bilhete é: não é um recado de despedida, não é uma ameaça.",
+            "start": 155.747,
+            "end": 161.35,
+            "dur": 5.602,
+            "pause_after": 1.667
+          },
+          {
+            "idx": 6,
+            "text": "É uma instrução, com hora marcada.",
+            "start": 163.017,
+            "end": 165.452,
+            "dur": 2.435,
+            "pause_after": 1.667
+          },
+          {
+            "idx": 7,
+            "text": "Alguém planejou estar naquele morro, naquela hora, fazer alguma coisa — e esperar um sinal.",
+            "start": 167.119,
+            "end": 172.914,
+            "dur": 5.795,
+            "pause_after": 4.3
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "slug": "cena4_dinheiro",
+        "hero": "E O DINHEIRO?",
+        "seals": [
+          "HIPÓTESE"
+        ],
+        "start": 177.214,
+        "end": 228.214,
+        "speech_end": 223.914,
+        "segments": [
+          {
+            "idx": 1,
+            "text": "A primeira hipótese da polícia foi a mais comum: latrocínio, roubo seguido de morte.",
+            "start": 177.214,
+            "end": 182.942,
+            "dur": 5.729,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 2,
+            "text": "Os dois teriam saído de Campos com uma quantia considerável para a época — os valores variam conforme a fonte, e é importante dizer que variam — e só uma parte pequena desse dinheiro foi encontrada com os corpos.",
+            "start": 184.66,
+            "end": 198.027,
+            "dur": 13.368,
+            "pause_after": 1.817
+          },
+          {
+            "idx": 3,
+            "text": "Mas a cena não combinava com um assalto comum: não havia sinais de luta, os corpos estavam lado a lado, vestidos, com as máscaras e o bilhete.",
+            "start": 199.845,
+            "end": 209.861,
+            "dur": 10.016,
+            "pause_after": 1.767
+          },
+          {
+            "idx": 4,
+            "text": "Quem rouba e mata não costuma deixar uma instrução escrita com hora marcada no bolso da vítima.",
+            "start": 211.628,
+            "end": 217.208,
+            "dur": 5.58,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 5,
+            "text": "A hipótese do roubo nunca foi provada — e nunca foi totalmente descartada.",
+            "start": 218.925,
+            "end": 223.914,
+            "dur": 4.988,
+            "pause_after": 4.3
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "slug": "cena5_pericia",
+        "hero": "INDETERMINADA",
+        "seals": [
+          "FATO"
+        ],
+        "start": 228.214,
+        "end": 294.592,
+        "speech_end": 290.192,
+        "segments": [
+          {
+            "idx": 1,
+            "text": "Aqui está o centro deste caso, e ele não é sobrenatural: é burocrático.",
+            "start": 228.214,
+            "end": 233.363,
+            "dur": 5.15,
+            "pause_after": 1.767
+          },
+          {
+            "idx": 2,
+            "text": "O laudo do Instituto Médico Legal saiu quase dois meses depois da descoberta dos corpos e apontou causa indeterminada para as duas mortes.",
+            "start": 235.131,
+            "end": 243.922,
+            "dur": 8.791,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 3,
+            "text": "Não havia sinais de violência.",
+            "start": 245.64,
+            "end": 247.677,
+            "dur": 2.037,
+            "pause_after": 1.617
+          },
+          {
+            "idx": 4,
+            "text": "E o exame que poderia responder à pergunta principal — o toxicológico, para saber se eles ingeriram alguma substância, como o bilhete sugere — nunca foi concluído de forma confiável, porque os corpos já estavam em decomposição avançada quando foram examinados.",
+            "start": 249.294,
+            "end": 266.077,
+            "dur": 16.783,
+            "pause_after": 1.817
+          },
+          {
+            "idx": 5,
+            "text": "Pense nisso: o bilhete fala em ingerir uma cápsula.",
+            "start": 267.894,
+            "end": 271.28,
+            "dur": 3.385,
+            "pause_after": 1.667
+          },
+          {
+            "idx": 6,
+            "text": "A única prova capaz de confirmar ou descartar isso era o exame toxicológico.",
+            "start": 272.947,
+            "end": 277.82,
+            "dur": 4.873,
+            "pause_after": 1.667
+          },
+          {
+            "idx": 7,
+            "text": "Esse exame se perdeu.",
+            "start": 279.487,
+            "end": 280.963,
+            "dur": 1.476,
+            "pause_after": 1.917
+          },
+          {
+            "idx": 8,
+            "text": "Sem causa da morte, qualquer teoria vira chute — e foi exatamente isso que aconteceu nas décadas seguintes.",
+            "start": 282.88,
+            "end": 290.192,
+            "dur": 7.312,
+            "pause_after": 4.4
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "slug": "cena6_conclusao_policial",
+        "hero": "EXPERIÊNCIA?",
+        "seals": [
+          "FATO",
+          "HIPÓTESE"
+        ],
+        "start": 294.592,
+        "end": 358.726,
+        "speech_end": 354.426,
+        "segments": [
+          {
+            "idx": 1,
+            "text": "Em setembro de 1966, o delegado responsável concluiu que os dois morreram numa, nas palavras registradas na imprensa da época, experiência parapsicológica mal-sucedida.",
+            "start": 294.592,
+            "end": 307.157,
+            "dur": 12.565,
+            "pause_after": 1.767
+          },
+          {
+            "idx": 2,
+            "text": "A investigação encontrou, na oficina de um deles, restos do chumbo usado nas máscaras e material de leitura sobre espiritismo científico, com trechos marcados falando de máscaras e de luz intensa.",
+            "start": 308.924,
+            "end": 321.943,
+            "dur": 13.019,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 3,
+            "text": "Um amigo dos dois relatou o interesse deles por esse tipo de experiência.",
+            "start": 323.661,
+            "end": 328.185,
+            "dur": 4.525,
+            "pause_after": 1.667
+          },
+          {
+            "idx": 4,
+            "text": "Isso é fato documentado: eles se prepararam, fabricaram as máscaras e subiram o morro seguindo um plano.",
+            "start": 329.853,
+            "end": 336.61,
+            "dur": 6.757,
+            "pause_after": 1.767
+          },
+          {
+            "idx": 5,
+            "text": "O que é hipótese — e precisa ser dito como hipótese — é que a cápsula tenha causado as mortes.",
+            "start": 338.377,
+            "end": 344.688,
+            "dur": 6.31,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 6,
+            "text": "Sem toxicológico, ninguém provou.",
+            "start": 346.405,
+            "end": 348.984,
+            "dur": 2.579,
+            "pause_after": 1.667
+          },
+          {
+            "idx": 7,
+            "text": "A conclusão policial foi uma interpretação, não uma prova.",
+            "start": 350.651,
+            "end": 354.426,
+            "dur": 3.774,
+            "pause_after": 4.3
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "slug": "cena7_luz",
+        "hero": "O RELATO",
+        "seals": [
+          "RELATO"
+        ],
+        "start": 358.726,
+        "end": 419.896,
+        "speech_end": 415.596,
+        "segments": [
+          {
+            "idx": 1,
+            "text": "E tem o relato que transformou esse caso policial em lenda mundial.",
+            "start": 358.726,
+            "end": 362.87,
+            "dur": 4.144,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 2,
+            "text": "Uma moradora de Niterói contou à imprensa, dias depois, que na noite de 17 de agosto viu um objeto oval e alaranjado, com brilho ao redor, pairando sobre o Morro do Vintém por alguns minutos.",
+            "start": 364.587,
+            "end": 377.576,
+            "dur": 12.989,
+            "pause_after": 1.767
+          },
+          {
+            "idx": 3,
+            "text": "Esse relato existe e foi publicado na época — isso é fato.",
+            "start": 379.344,
+            "end": 383.244,
+            "dur": 3.901,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 4,
+            "text": "O que ele significa, ninguém sabe.",
+            "start": 384.962,
+            "end": 387.447,
+            "dur": 2.485,
+            "pause_after": 1.617
+          },
+          {
+            "idx": 5,
+            "text": "Pode ter sido um fenômeno comum mal interpretado, pode ter sido exagero de memória depois que o caso ficou famoso, pode ter sido qualquer outra coisa.",
+            "start": 389.064,
+            "end": 398.705,
+            "dur": 9.641,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 6,
+            "text": "O que ele não é: prova.",
+            "start": 400.422,
+            "end": 402.222,
+            "dur": 1.8,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 7,
+            "text": "Nenhuma investigação ligou aquela luz às mortes.",
+            "start": 403.939,
+            "end": 407.121,
+            "dur": 3.182,
+            "pause_after": 1.667
+          },
+          {
+            "idx": 8,
+            "text": "Mas foi esse relato que fez o caso atravessar fronteiras e entrar para sempre nas listas de mistérios sem solução.",
+            "start": 408.788,
+            "end": 415.596,
+            "dur": 6.808,
+            "pause_after": 4.3
+          }
+        ]
+      },
+      {
+        "id": 8,
+        "slug": "cena8_arquivamento",
+        "hero": "ARQUIVADO",
+        "seals": [
+          "FATO"
+        ],
+        "start": 419.896,
+        "end": 476.969,
+        "speech_end": 472.669,
+        "segments": [
+          {
+            "idx": 1,
+            "text": "Sem causa da morte, sem toxicológico e sem suspeito, a investigação foi arquivada cerca de três anos depois, em 1969.",
+            "start": 419.896,
+            "end": 429.717,
+            "dur": 9.82,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 2,
+            "text": "Ninguém foi responsabilizado.",
+            "start": 431.434,
+            "end": 433.392,
+            "dur": 1.958,
+            "pause_after": 1.617
+          },
+          {
+            "idx": 3,
+            "text": "Nenhuma das hipóteses — roubo, substância ingerida por vontade própria, experiência que deu errado, participação de terceiros — foi provada ou descartada com prova material.",
+            "start": 435.009,
+            "end": 446.617,
+            "dur": 11.607,
+            "pause_after": 1.817
+          },
+          {
+            "idx": 4,
+            "text": "O arquivo fechou, mas o caso não.",
+            "start": 448.434,
+            "end": 451.016,
+            "dur": 2.582,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 5,
+            "text": "E repare na ironia: o que manteve esse mistério vivo por quase sessenta anos não foi um sinal no céu.",
+            "start": 452.734,
+            "end": 459.131,
+            "dur": 6.398,
+            "pause_after": 1.667
+          },
+          {
+            "idx": 6,
+            "text": "Foi um exame que não foi feito a tempo.",
+            "start": 460.799,
+            "end": 463.104,
+            "dur": 2.305,
+            "pause_after": 1.767
+          },
+          {
+            "idx": 7,
+            "text": "A pergunta mais simples de todas — do que eles morreram? — ficou sem resposta por falha do próprio processo.",
+            "start": 464.871,
+            "end": 472.669,
+            "dur": 7.798,
+            "pause_after": 4.3
+          }
+        ]
+      },
+      {
+        "id": 9,
+        "slug": "cena9_fecho_cta",
+        "hero": "QUAL É A SUA TEORIA?",
+        "seals": [
+          "FATO",
+          "HIPÓTESE",
+          "LENDA"
+        ],
+        "start": 476.969,
+        "end": 556.0,
+        "speech_end": 552.0,
+        "segments": [
+          {
+            "idx": 1,
+            "text": "Então vamos separar, como a gente faz aqui.",
+            "start": 476.969,
+            "end": 479.947,
+            "dur": 2.978,
+            "pause_after": 1.617
+          },
+          {
+            "idx": 2,
+            "text": "Fato: dois técnicos subiram um morro com máscaras de chumbo fabricadas por eles, um bilhete com hora marcada e uma cápsula mencionada que nunca foi encontrada.",
+            "start": 481.565,
+            "end": 491.757,
+            "dur": 10.193,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 3,
+            "text": "Fato: não havia sinais de violência, e a causa das mortes nunca foi determinada.",
+            "start": 493.475,
+            "end": 499.338,
+            "dur": 5.863,
+            "pause_after": 1.717
+          },
+          {
+            "idx": 4,
+            "text": "Hipótese: uma experiência que saiu do controle.",
+            "start": 501.055,
+            "end": 504.358,
+            "dur": 3.303,
+            "pause_after": 1.567
+          },
+          {
+            "idx": 5,
+            "text": "Hipótese: crime com participação de terceiros.",
+            "start": 505.925,
+            "end": 509.051,
+            "dur": 3.126,
+            "pause_after": 1.617
+          },
+          {
+            "idx": 6,
+            "text": "Lenda: tudo o que foi acrescentado depois sem prova.",
+            "start": 510.669,
+            "end": 514.079,
+            "dur": 3.41,
+            "pause_after": 1.817
+          },
+          {
+            "idx": 7,
+            "text": "Agora eu quero saber de você: com o que a investigação realmente provou, qual explicação faz mais sentido?",
+            "start": 515.896,
+            "end": 522.78,
+            "dur": 6.884,
+            "pause_after": 1.567
+          },
+          {
+            "idx": 8,
+            "text": "Comenta aí embaixo.",
+            "start": 524.348,
+            "end": 525.758,
+            "dur": 1.41,
+            "pause_after": 1.517
+          },
+          {
+            "idx": 9,
+            "text": "E se você gosta de caso real contado sem inventar detalhe, deixa o like e se inscreve no canal, porque toda semana tem um caso novo aqui.",
+            "start": 527.275,
+            "end": 536.404,
+            "dur": 9.129,
+            "pause_after": 1.667
+          },
+          {
+            "idx": 10,
+            "text": "No próximo vídeo, uma mulher que saiu para almoçar no centro do Rio, em plena luz do dia, e nunca mais foi vista.",
+            "start": 538.071,
+            "end": 546.006,
+            "dur": 7.935,
+            "pause_after": 1.767
+          },
+          {
+            "idx": 11,
+            "text": "Esse é o Casos Não Encerrados.",
+            "start": 547.774,
+            "end": 549.804,
+            "dur": 2.03,
+            "pause_after": 1.517
+          },
+          {
+            "idx": 12,
+            "text": "Até lá.",
+            "start": 551.321,
+            "end": 552.0,
+            "dur": 0.678,
+            "pause_after": 4.0
+          }
+        ]
+      }
+    ],
+    "foley": [
+      {
+        "t": 52.033,
+        "kind": "stamp",
+        "gain": 0.72
+      },
+      {
+        "t": 111.824,
+        "kind": "stamp",
+        "gain": 0.72
+      },
+      {
+        "t": 177.254,
+        "kind": "stamp",
+        "gain": 0.72
+      },
+      {
+        "t": 228.254,
+        "kind": "stamp",
+        "gain": 0.72
+      },
+      {
+        "t": 294.632,
+        "kind": "stamp",
+        "gain": 0.72
+      },
+      {
+        "t": 358.766,
+        "kind": "stamp",
+        "gain": 0.72
+      },
+      {
+        "t": 419.936,
+        "kind": "stamp",
+        "gain": 0.72
+      },
+      {
+        "t": 477.009,
+        "kind": "stamp",
+        "gain": 0.72
+      },
+      {
+        "t": 0.0,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 0.14,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 0.28,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 0.42,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 0.56,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 0.7,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 0.84,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 0.98,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 1.12,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 1.26,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 1.4,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 1.54,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 1.68,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 1.82,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 1.96,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 2.1,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 2.24,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 2.38,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 4.097,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 4.237,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 4.377,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 4.517,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 4.657,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 4.797,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 4.937,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 5.077,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 5.217,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 5.357,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 5.497,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 5.637,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 5.777,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 5.917,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 6.057,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 6.197,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 6.337,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 6.477,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 6.617,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 6.757,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 6.897,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 8.582,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 8.722,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 8.862,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 9.002,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 9.142,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 9.282,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 9.422,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 9.562,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 11.28,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 11.42,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 11.56,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 11.7,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 11.84,
+        "kind": "tick",
+        "gain": 0.42
+      },
+      {
+        "t": 129.12,
+        "kind": "paper",
+        "gain": 0.6
+      },
+      {
+        "t": 142.322,
+        "kind": "paper",
+        "gain": 0.6
+      },
+      {
+        "t": 156.047,
+        "kind": "paper",
+        "gain": 0.6
+      },
+      {
+        "t": 240.581,
+        "kind": "stamp",
+        "gain": 0.85
+      },
+      {
+        "t": 425.297,
+        "kind": "paper",
+        "gain": 0.7
+      },
+      {
+        "t": 426.574,
+        "kind": "stamp",
+        "gain": 0.9
+      }
+    ],
+    "num_cues": 178
+  },
+  "short1": {
+    "duration": 32.122,
+    "segments": [
+      {
+        "idx": 1,
+        "text": "Dezoito e trinta: ingerir cápsula.",
+        "start": 0.0,
+        "end": 2.271,
+        "dur": 2.271,
+        "pause_after": 0.45
+      },
+      {
+        "idx": 2,
+        "text": "Depois do efeito, proteger os metais.",
+        "start": 2.721,
+        "end": 5.402,
+        "dur": 2.681,
+        "pause_after": 0.4
+      },
+      {
+        "idx": 3,
+        "text": "Aguardar sinal.",
+        "start": 5.802,
+        "end": 6.86,
+        "dur": 1.057,
+        "pause_after": 0.4
+      },
+      {
+        "idx": 4,
+        "text": "Máscara.",
+        "start": 7.26,
+        "end": 7.884,
+        "dur": 0.625,
+        "pause_after": 0.65
+      },
+      {
+        "idx": 5,
+        "text": "Esse bilhete foi encontrado no bolso de um homem morto no alto de um morro em Niterói, em agosto de 1966.",
+        "start": 8.534,
+        "end": 15.625,
+        "dur": 7.091,
+        "pause_after": 0.45
+      },
+      {
+        "idx": 6,
+        "text": "Ao lado dele, outro homem morto.",
+        "start": 16.075,
+        "end": 18.27,
+        "dur": 2.195,
+        "pause_after": 0.4
+      },
+      {
+        "idx": 7,
+        "text": "Os dois vestiam terno, capa de chuva e uma máscara de chumbo sobre os olhos.",
+        "start": 18.67,
+        "end": 23.103,
+        "dur": 4.433,
+        "pause_after": 0.6
+      },
+      {
+        "idx": 8,
+        "text": "Do que eles morreram? Ninguém sabe até hoje. O caso completo está no canal, se inscreve para não perder.",
+        "start": 23.703,
+        "end": 31.572,
+        "dur": 7.868,
+        "pause_after": 0.55
+      }
+    ],
+    "foley": [
+      {
+        "t": 0.0,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 0.14,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 0.28,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 0.42,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 0.56,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 0.7,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 0.84,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 0.98,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 1.12,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 1.26,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 1.4,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 1.54,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 1.68,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 1.82,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 1.96,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 2.1,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 2.721,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 2.861,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 3.001,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 3.141,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 3.281,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 3.421,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 3.561,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 3.701,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 3.841,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 3.981,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 4.121,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 4.261,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 4.401,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 4.541,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 4.681,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 4.821,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 4.961,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 5.101,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 5.241,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 5.802,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 5.942,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 6.082,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 6.222,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 6.362,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 6.502,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 6.642,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 6.782,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 7.26,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 7.4,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 7.54,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 7.68,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 7.82,
+        "kind": "tick",
+        "gain": 0.44
+      },
+      {
+        "t": 8.534,
+        "kind": "stamp",
+        "gain": 0.68
+      },
+      {
+        "t": 23.703,
+        "kind": "stamp",
+        "gain": 0.78
+      }
+    ],
+    "rate": "-1%",
+    "num_cues": 21
+  },
+  "short2": {
+    "duration": 43.168,
+    "segments": [
+      {
+        "idx": 1,
+        "text": "O laudo do Instituto Médico Legal saiu quase dois meses depois da descoberta dos corpos e apontou causa indeterminada para as duas mortes.",
+        "start": 0.0,
+        "end": 7.897,
+        "dur": 7.897,
+        "pause_after": 0.45
+      },
+      {
+        "idx": 2,
+        "text": "Não havia sinais de violência.",
+        "start": 8.347,
+        "end": 10.185,
+        "dur": 1.839,
+        "pause_after": 0.35
+      },
+      {
+        "idx": 3,
+        "text": "E o exame que poderia responder à pergunta principal — o toxicológico, para saber se eles ingeriram alguma substância, como o bilhete sugere — nunca foi concluído de forma confiável, porque os corpos já estavam em decomposição avançada quando foram examinados.",
+        "start": 10.535,
+        "end": 25.625,
+        "dur": 15.09,
+        "pause_after": 0.55
+      },
+      {
+        "idx": 4,
+        "text": "Pense nisso: o bilhete fala em ingerir uma cápsula.",
+        "start": 26.175,
+        "end": 29.225,
+        "dur": 3.05,
+        "pause_after": 0.4
+      },
+      {
+        "idx": 5,
+        "text": "A única prova capaz de confirmar ou descartar isso era o exame toxicológico.",
+        "start": 29.625,
+        "end": 33.997,
+        "dur": 4.372,
+        "pause_after": 0.4
+      },
+      {
+        "idx": 6,
+        "text": "Esse exame se perdeu.",
+        "start": 34.397,
+        "end": 35.72,
+        "dur": 1.322,
+        "pause_after": 0.6
+      },
+      {
+        "idx": 7,
+        "text": "O mistério não é o sinal. É o exame que não foi feito. Caso completo no canal.",
+        "start": 36.32,
+        "end": 42.618,
+        "dur": 6.298,
+        "pause_after": 0.55
+      }
+    ],
+    "foley": [
+      {
+        "t": 0.05,
+        "kind": "stamp",
+        "gain": 0.72
+      },
+      {
+        "t": 34.397,
+        "kind": "stamp",
+        "gain": 0.85
+      },
+      {
+        "t": 36.32,
+        "kind": "paper",
+        "gain": 0.65
+      }
+    ],
+    "rate": "-1%",
+    "num_cues": 32
+  }
+}

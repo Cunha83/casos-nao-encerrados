@@ -1,0 +1,46 @@
+[Script Info]
+Title: Casos Nao Encerrados - EP01
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Impact,64,&H00E2EFF4,&H002EC1F2,&H00080A0B,&H96000000,-1,0,0,0,100,100,1.2,0,1,4.5,2.5,2,60,60,270,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.09,Sub,,0,0,0,,O LAUDO DO INSTITUTO
+Dialogue: 0,0:00:01.11,0:00:02.63,Sub,,0,0,0,,MÉDICO LEGAL SAIU QUASE
+Dialogue: 0,0:00:02.65,0:00:03.79,Sub,,0,0,0,,DOIS MESES DEPOIS DA
+Dialogue: 0,0:00:03.81,0:00:05.12,Sub,,0,0,0,,DESCOBERTA DOS CORPOS E
+Dialogue: 0,0:00:05.14,0:00:05.88,Sub,,0,0,0,,APONTOU CAUSA
+Dialogue: 0,0:00:05.90,0:00:06.91,Sub,,0,0,0,,INDETERMINADA PARA AS
+Dialogue: 0,0:00:06.93,0:00:08.05,Sub,,0,0,0,,DUAS MORTES.
+Dialogue: 0,0:00:08.35,0:00:09.46,Sub,,0,0,0,,NÃO HAVIA SINAIS DE
+Dialogue: 0,0:00:09.48,0:00:11.17,Sub,,0,0,0,,VIOLÊNCIA. E O EXAME QUE
+Dialogue: 0,0:00:11.19,0:00:12.08,Sub,,0,0,0,,PODERIA RESPONDER À
+Dialogue: 0,0:00:12.10,0:00:13.55,Sub,,0,0,0,,PERGUNTA PRINCIPAL — O
+Dialogue: 0,0:00:13.57,0:00:15.35,Sub,,0,0,0,,TOXICOLÓGICO, PARA SABER
+Dialogue: 0,0:00:15.37,0:00:16.52,Sub,,0,0,0,,SE ELES INGERIRAM ALGUMA
+Dialogue: 0,0:00:16.54,0:00:17.90,Sub,,0,0,0,,SUBSTÂNCIA, COMO O
+Dialogue: 0,0:00:17.92,0:00:19.39,Sub,,0,0,0,,BILHETE SUGERE — NUNCA
+Dialogue: 0,0:00:19.41,0:00:20.52,Sub,,0,0,0,,FOI CONCLUÍDO DE FORMA
+Dialogue: 0,0:00:20.54,0:00:21.89,Sub,,0,0,0,,CONFIÁVEL, PORQUE OS
+Dialogue: 0,0:00:21.91,0:00:22.93,Sub,,0,0,0,,CORPOS JÁ ESTAVAM EM
+Dialogue: 0,0:00:22.95,0:00:24.31,Sub,,0,0,0,,DECOMPOSIÇÃO AVANÇADA
+Dialogue: 0,0:00:24.33,0:00:25.76,Sub,,0,0,0,,QUANDO FORAM EXAMINADOS.
+Dialogue: 0,0:00:26.18,0:00:27.08,Sub,,0,0,0,,PENSE NISSO:
+Dialogue: 0,0:00:27.17,0:00:28.06,Sub,,0,0,0,,O BILHETE FALA EM
+Dialogue: 0,0:00:28.08,0:00:29.35,Sub,,0,0,0,,INGERIR UMA CÁPSULA.
+Dialogue: 0,0:00:29.62,0:00:30.89,Sub,,0,0,0,,A ÚNICA PROVA CAPAZ DE
+Dialogue: 0,0:00:30.91,0:00:32.16,Sub,,0,0,0,,CONFIRMAR OU DESCARTAR
+Dialogue: 0,0:00:32.18,0:00:33.00,Sub,,0,0,0,,ISSO ERA O EXAME
+Dialogue: 0,0:00:33.02,0:00:35.02,Sub,,0,0,0,,TOXICOLÓGICO. ESSE EXAME
+Dialogue: 0,0:00:35.04,0:00:36.87,Sub,,0,0,0,,SE PERDEU. O MISTÉRIO
+Dialogue: 0,0:00:36.89,0:00:37.92,Sub,,0,0,0,,NÃO É O SINAL.
+Dialogue: 0,0:00:38.61,0:00:39.81,Sub,,0,0,0,,É O EXAME QUE NÃO FOI
+Dialogue: 0,0:00:39.83,0:00:42.14,Sub,,0,0,0,,FEITO. CASO COMPLETO NO
+Dialogue: 0,0:00:42.16,0:00:42.81,Sub,,0,0,0,,CANAL.

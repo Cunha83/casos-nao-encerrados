@@ -1,0 +1,35 @@
+[Script Info]
+Title: Casos Nao Encerrados - EP01
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Impact,64,&H00E2EFF4,&H002EC1F2,&H00080A0B,&H96000000,-1,0,0,0,100,100,1.2,0,1,4.5,2.5,2,60,60,270,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.20,Sub,,0,0,0,,DEZOITO E TRINTA:
+Dialogue: 0,0:00:01.22,0:00:02.41,Sub,,0,0,0,,INGERIR CÁPSULA.
+Dialogue: 0,0:00:02.72,0:00:03.93,Sub,,0,0,0,,DEPOIS DO EFEITO,
+Dialogue: 0,0:00:04.04,0:00:05.55,Sub,,0,0,0,,PROTEGER OS METAIS.
+Dialogue: 0,0:00:05.80,0:00:07.02,Sub,,0,0,0,,AGUARDAR SINAL.
+Dialogue: 0,0:00:07.26,0:00:09.23,Sub,,0,0,0,,MÁSCARA. ESSE BILHETE
+Dialogue: 0,0:00:09.25,0:00:10.48,Sub,,0,0,0,,FOI ENCONTRADO NO BOLSO
+Dialogue: 0,0:00:10.50,0:00:11.48,Sub,,0,0,0,,DE UM HOMEM MORTO NO
+Dialogue: 0,0:00:11.50,0:00:12.30,Sub,,0,0,0,,ALTO DE UM MORRO EM
+Dialogue: 0,0:00:12.32,0:00:13.76,Sub,,0,0,0,,NITERÓI, EM AGOSTO DE
+Dialogue: 0,0:00:13.78,0:00:17.20,Sub,,0,0,0,,1966. AO LADO DELE,
+Dialogue: 0,0:00:17.22,0:00:18.40,Sub,,0,0,0,,OUTRO HOMEM MORTO.
+Dialogue: 0,0:00:18.67,0:00:20.12,Sub,,0,0,0,,OS DOIS VESTIAM TERNO,
+Dialogue: 0,0:00:20.14,0:00:21.20,Sub,,0,0,0,,CAPA DE CHUVA E UMA
+Dialogue: 0,0:00:21.22,0:00:22.48,Sub,,0,0,0,,MÁSCARA DE CHUMBO SOBRE
+Dialogue: 0,0:00:22.50,0:00:24.25,Sub,,0,0,0,,OS OLHOS. DO QUE ELES
+Dialogue: 0,0:00:24.27,0:00:26.57,Sub,,0,0,0,,MORRERAM? NINGUÉM SABE
+Dialogue: 0,0:00:26.59,0:00:28.60,Sub,,0,0,0,,ATÉ HOJE. O CASO
+Dialogue: 0,0:00:28.62,0:00:29.97,Sub,,0,0,0,,COMPLETO ESTÁ NO CANAL,
+Dialogue: 0,0:00:30.08,0:00:31.05,Sub,,0,0,0,,SE INSCREVE PARA NÃO
+Dialogue: 0,0:00:31.07,0:00:31.69,Sub,,0,0,0,,PERDER.

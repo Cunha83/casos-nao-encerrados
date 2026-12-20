@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.tmp
+audio/parts/
+audio/teste_cena1/
+ep01-teste-*.mp3
+audit/ffmpeg_*.log
