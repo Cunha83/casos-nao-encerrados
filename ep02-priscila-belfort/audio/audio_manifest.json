@@ -1,0 +1,77 @@
+{
+  "voice": "Orus",
+  "model": "gemini-3.8-flash-tts",
+  "scenes": [
+    {
+      "id": "c01",
+      "name": "Gancho",
+      "badge": "FATO",
+      "file": "c01.wav",
+      "vo_duration": 13.84
+    },
+    {
+      "id": "c02",
+      "name": "Quem era Priscila",
+      "badge": "FATO",
+      "file": "c02.wav",
+      "vo_duration": 15.51
+    },
+    {
+      "id": "c03",
+      "name": "A última manhã",
+      "badge": "FATO",
+      "file": "c03.wav",
+      "vo_duration": 26.21
+    },
+    {
+      "id": "c04",
+      "name": "A cidade inteira procurando",
+      "badge": "FATO",
+      "file": "c04.wav",
+      "vo_duration": 25.23
+    },
+    {
+      "id": "c05",
+      "name": "Pistas que não levaram a lugar nenhum",
+      "badge": "FATO",
+      "file": "c05.wav",
+      "vo_duration": 21.79
+    },
+    {
+      "id": "c06",
+      "name": "As hipóteses",
+      "badge": "HIPÓTESE",
+      "file": "c06.wav",
+      "vo_duration": 23.22
+    },
+    {
+      "id": "c07",
+      "name": "A confissão que desmoronou",
+      "badge": "RELATO",
+      "file": "c07.wav",
+      "vo_duration": 24.04
+    },
+    {
+      "id": "c08",
+      "name": "O legado",
+      "badge": "FATO",
+      "file": "c08.wav",
+      "vo_duration": 32.88
+    },
+    {
+      "id": "c09",
+      "name": "Fecho + CTA padrão",
+      "badge": "FATO",
+      "file": "c09.wav",
+      "vo_duration": 23.88
+    }
+  ],
+  "shorts": {
+    "short1_closing": {
+      "file": "short1_closing.wav",
+      "duration": 2.04
+    }
+  },
+  "ambient_file": "ambient_noir.wav",
+  "ambient_duration": 60.0
+}

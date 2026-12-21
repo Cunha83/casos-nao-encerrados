@@ -1,0 +1,96 @@
+{
+  "episode": "casos-ep02-priscila-belfort",
+  "title": "ELA SAIU PARA ALMOÇAR E NUNCA VOLTOU: o caso Priscila Belfort e o alerta que leva o nome dela",
+  "voice": "Orus",
+  "model": "gemini-3.8-flash-tts",
+  "scenes": [
+    {
+      "id": "c01",
+      "name": "Gancho",
+      "badge": "FATO",
+      "narration": "Meio-dia de uma sexta-feira, no centro do Rio. Uma jovem de 29 anos sai do trabalho para almoçar... e nunca mais é vista. Vinte e dois anos depois, o nome dela virou lei em votação no Senado. Este é o caso Priscila Belfort.",
+      "visual": "Avenida movimentada ilustrada ao meio-dia, relógio marcando 13h, multidão em movimento e uma silhueta que some entre as pessoas."
+    },
+    {
+      "id": "c02",
+      "name": "Quem era Priscila",
+      "badge": "FATO",
+      "narration": "Priscila Vieira Belfort tinha 29 anos, era funcionária pública e trabalhava na Secretaria Municipal de Esportes e Lazer, na Avenida Presidente Vargas. O Brasil conheceria o nome dela também por ser irmã do lutador Vitor Belfort — mas esta história é sobre ela.",
+      "visual": "Prédio administrativo ilustrado, crachá genérico sem foto, mapa do Centro do Rio destacando Presidente Vargas e Marechal Floriano."
+    },
+    {
+      "id": "c03",
+      "name": "A última manhã",
+      "badge": "FATO",
+      "narration": "Na sexta-feira, 9 de janeiro de 2004, Priscila acordou indisposta. A mãe, Jovita, insistiu e a levou de carona ao trabalho. Por volta das onze, ela estava no escritório, fazendo ligações. Às treze horas, um funcionário do prédio a viu caminhando, desatenta, pela Avenida Marechal Floriano. Foi a última vez que alguém a viu. Segundo a mãe, ela estava com pouco dinheiro, sem cartões e com o celular descarregado.",
+      "visual": "Linha do tempo ilustrada 11h -> 13h, rua movimentada, celular com bateria zerada em destaque."
+    },
+    {
+      "id": "c04",
+      "name": "A cidade inteira procurando",
+      "badge": "FATO",
+      "narration": "Naquela noite, o irmão registrou o desaparecimento. Em poucos dias, o rosto de Priscila estava em panfletos, camisetas e outdoors pela cidade inteira. O Disque Denúncia recebeu milhares de ligações. Hospitais e o IML foram vasculhados. E o caso foi para a Delegacia Antissequestro, como possível sequestro. Mas o telefonema que todos esperavam... nunca veio. Nenhum pedido de resgate. Nunca.",
+      "visual": "Parede de panfletos ilustrados sem foto real, telefones tocando, mapa com pontos de busca."
+    },
+    {
+      "id": "c05",
+      "name": "Pistas que não levaram a lugar nenhum",
+      "badge": "FATO",
+      "cta_visual": true,
+      "narration": "Em maio, foi oferecida uma recompensa por pistas, algo inédito então. Em julho, uma operação no Morro da Providência procurou Priscila numa garagem indicada por denúncias. Não havia nada lá. Um corpo encontrado em Búzios fez a família correr para um exame de DNA. O resultado foi negativo. Não era ela. Cada pista falsa era uma nova queda para a família.",
+      "visual": "Arquivo de investigação ilustrado, pastas se fechando uma a uma; selo do canal + inscreva-se no fim da cena."
+    },
+    {
+      "id": "c06",
+      "name": "As hipóteses",
+      "badge": "HIPÓTESE",
+      "narration": "Sem resgate, a polícia passou a trabalhar também com a hipótese de homicídio. A família, por outro lado, sempre sustentou a esperança de que Priscila estivesse viva — e levantou até a possibilidade de uma confusão mental naquele dia. Em 2007, o namorado dela disse, em rede nacional, acreditar que ela teria fugido. Hipóteses, todas. Prova, nenhuma.",
+      "visual": "Quadro de investigação com três cartões marcados HIPÓTESE, nenhum conectado por fio definitivo."
+    },
+    {
+      "id": "c07",
+      "name": "A confissão que desmoronou",
+      "badge": "RELATO",
+      "narration": "Em agosto de 2007, uma mulher se entregou ao Ministério Público e confessou ter participado do sequestro e da morte de Priscila, indicando um sítio em São Gonçalo onde estariam os restos. A polícia escavou. Não encontrou nada. A versão tinha contradições e foi descartada. Para a família, foi mais uma esperança destruída — e um aviso sobre como o sensacionalismo machuca quem já perdeu tudo.",
+      "visual": "Terreno vazio ilustrado ao entardecer, pá cravada na terra, pasta do caso recebendo carimbo 'não confirmado'. Sem detalhes gráficos."
+    },
+    {
+      "id": "c08",
+      "name": "O legado",
+      "badge": "FATO",
+      "narration": "Jovita Belfort transformou a dor em luta. Virou ativista pela causa dos desaparecidos, e em 2014 o Rio ganhou uma delegacia só para descobrir paradeiros. Em 2024, a série Volta Priscila recontou o caso para o país. E agora, em dezembro de 2026, o Senado aprovou o Alerta Pri: um aviso gratuito no celular de quem estiver perto de um desaparecimento, inspirado no Amber Alert americano. O projeto aguarda sanção e regulamentação. Se funcionar, nenhuma família vai esperar sozinha nas primeiras horas — as horas que importam.",
+      "visual": "Celular recebendo alerta ilustrado, mapa da região acendendo pontos, arco do tempo 2004 -> 2014 -> 2024 -> 2026."
+    },
+    {
+      "id": "c09",
+      "name": "Fecho + CTA padrão",
+      "badge": "FATO",
+      "narration": "O inquérito continua aberto. Priscila continua oficialmente desaparecida. Se você tem qualquer informação, procure o Disque Denúncia ou a Delegacia de Descoberta de Paradeiros. E se este caso te tocou, deixa o like, inscreve-se no canal e comenta: o Alerta Pri deveria existir há quanto tempo? Porque alguns casos não se encerram. Eles esperam.",
+      "visual": "Avenida ao entardecer, silhueta distante, selo do canal e pergunta na tela."
+    }
+  ],
+  "shorts": [
+    {
+      "slug": "short1-13h-centro-do-rio",
+      "scenes": ["c01", "c03"],
+      "frame0": "ELA SAIU PARA ALMOÇAR",
+      "closing_question": "Como alguém some no meio da multidão?",
+      "title": "Ela saiu para almoçar e nunca voltou #shorts",
+      "pinned_comment": "22 anos sem resposta. Você lembra desse caso?"
+    },
+    {
+      "slug": "short2-alerta-pri",
+      "scenes": ["c08"],
+      "frame0": "ALERTA PRI",
+      "title": "O Senado aprovou o Alerta Pri. Você sabe o que é? #shorts",
+      "pinned_comment": "Esse alerta deveria existir desde quando?"
+    }
+  ],
+  "sources": [
+    "https://imprensa.disney.com.br/novidades/true-crime-brasileiro-entenda-a-hist%C3%B3ria-do-desaparecimento-de-priscila-belfort",
+    "https://pt.wikipedia.org/wiki/Desaparecimento_de_Priscila_Belfort",
+    "https://comcausa.org.br/memoria-priscila-belfort-um-desaparecimento-em-plena-luz-do-dia-e-o-que-o-rio-ainda-nao-conseguiu-responder/",
+    "https://ncnews.com.br/2026/12/16/alerta-pri-senado-aprova-alerta-celular/",
+    "https://www.semnarrativa.com.br/blog/alerta-pri-desaparecidos-celular/"
+  ]
+}
